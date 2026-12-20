@@ -1,0 +1,21 @@
+# Raw HTTP fetch caches (re-fetched by scripts/scrape_fasteners.py)
+# Keep top-level cache/*.json and cache/manifest.jsonl for offline builds & price history.
+cache/balticbolt/
+cache/polt24/
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xlsm
+~$*.xls
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,2186 @@
+[
+  {
+    "groupId": 7,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 8.8",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=7"
+  },
+  {
+    "groupId": 8,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 8.8 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=8"
+  },
+  {
+    "groupId": 12,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 8.8 ZN FT",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=12"
+  },
+  {
+    "groupId": 13,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 8.8 fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=13"
+  },
+  {
+    "groupId": 14,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 10.9",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=14"
+  },
+  {
+    "groupId": 15,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 10.9 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=15"
+  },
+  {
+    "groupId": 16,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 12.9",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=16"
+  },
+  {
+    "groupId": 17,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 12.9 fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=17"
+  },
+  {
+    "groupId": 19,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 A2 (-70)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=19"
+  },
+  {
+    "groupId": 20,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 A4 (-70)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=20"
+  },
+  {
+    "groupId": 21,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 A4-80",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=21"
+  },
+  {
+    "groupId": 2628,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 8.8 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2628"
+  },
+  {
+    "groupId": 2629,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 12.9 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2629"
+  },
+  {
+    "groupId": 2630,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 10.9 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2630"
+  },
+  {
+    "groupId": 2631,
+    "parentId": 6,
+    "parentLabel": "DIN 912",
+    "parentTitle": "DIN 912 -BB",
+    "groupName": "DIN 912 8.8 FT",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2631"
+  },
+  {
+    "groupId": 38,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 8.8 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=38"
+  },
+  {
+    "groupId": 39,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 10.9 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=39"
+  },
+  {
+    "groupId": 2632,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 10.9 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2632"
+  },
+  {
+    "groupId": 2633,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 12.9",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2633"
+  },
+  {
+    "groupId": 2634,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 8.8",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2634"
+  },
+  {
+    "groupId": 2635,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 8.8 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2635"
+  },
+  {
+    "groupId": 2636,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 8.8 ZN FT",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2636"
+  },
+  {
+    "groupId": 2639,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 A2 (-70)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2639"
+  },
+  {
+    "groupId": 2640,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 8.8 FT",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2640"
+  },
+  {
+    "groupId": 2641,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 A4 Bumax88",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2641"
+  },
+  {
+    "groupId": 2643,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 A4 (-70)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2643"
+  },
+  {
+    "groupId": 2644,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 A4-80",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2644"
+  },
+  {
+    "groupId": 2645,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 10.9",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2645"
+  },
+  {
+    "groupId": 2646,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 12.9 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2646"
+  },
+  {
+    "groupId": 2647,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 A4 Bumax109",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2647"
+  },
+  {
+    "groupId": 3227,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 8.8 zinc plated 8 TLP + SL",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3227"
+  },
+  {
+    "groupId": 3228,
+    "parentId": 37,
+    "parentLabel": "ISO 4762",
+    "parentTitle": "ISO 4762 -BB",
+    "groupName": "ISO 4762 10.9 flZnL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3228"
+  },
+  {
+    "groupId": 44,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 10.9 type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=44"
+  },
+  {
+    "groupId": 45,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 10.9 ZN type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=45"
+  },
+  {
+    "groupId": 46,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 10.9 ZN TX type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=46"
+  },
+  {
+    "groupId": 47,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A2 type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=47"
+  },
+  {
+    "groupId": 2598,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A2 type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2598"
+  },
+  {
+    "groupId": 2599,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 10.9 ZN type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2599"
+  },
+  {
+    "groupId": 2600,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 10.9 type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2600"
+  },
+  {
+    "groupId": 3229,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A2 TX type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3229"
+  },
+  {
+    "groupId": 3230,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A2 TX type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3230"
+  },
+  {
+    "groupId": 3331,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 10.9 ZN TX type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3331"
+  },
+  {
+    "groupId": 3750,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A4 type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3750"
+  },
+  {
+    "groupId": 3751,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A4 TX type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3751"
+  },
+  {
+    "groupId": 3752,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A4-70 type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3752"
+  },
+  {
+    "groupId": 3753,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A4-70 TX type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3753"
+  },
+  {
+    "groupId": 3754,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A4 type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3754"
+  },
+  {
+    "groupId": 3755,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A4 TX type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3755"
+  },
+  {
+    "groupId": 3756,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A4-70 type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3756"
+  },
+  {
+    "groupId": 3757,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A4-70 TX type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3757"
+  },
+  {
+    "groupId": 3758,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A2-70 type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3758"
+  },
+  {
+    "groupId": 3759,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A2-70 TX type 2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3759"
+  },
+  {
+    "groupId": 3760,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A2-70 type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3760"
+  },
+  {
+    "groupId": 3761,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "ISO 7380 A2-70 TX type 1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3761"
+  },
+  {
+    "groupId": 3853,
+    "parentId": 43,
+    "parentLabel": "ISO 7380",
+    "parentTitle": "ISO 7380 -BB",
+    "groupName": "Art 9020 A2-70",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3853"
+  },
+  {
+    "groupId": 53,
+    "parentId": 52,
+    "parentLabel": "ISO 10642",
+    "parentTitle": "ISO 10642 -BB",
+    "groupName": "ISO 10642 10.9",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=53"
+  },
+  {
+    "groupId": 54,
+    "parentId": 52,
+    "parentLabel": "ISO 10642",
+    "parentTitle": "ISO 10642 -BB",
+    "groupName": "ISO 10642 10.9 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=54"
+  },
+  {
+    "groupId": 55,
+    "parentId": 52,
+    "parentLabel": "ISO 10642",
+    "parentTitle": "ISO 10642 -BB",
+    "groupName": "ISO 10642 8.8",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=55"
+  },
+  {
+    "groupId": 56,
+    "parentId": 52,
+    "parentLabel": "ISO 10642",
+    "parentTitle": "ISO 10642 -BB",
+    "groupName": "ISO 10642 8.8 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=56"
+  },
+  {
+    "groupId": 57,
+    "parentId": 52,
+    "parentLabel": "ISO 10642",
+    "parentTitle": "ISO 10642 -BB",
+    "groupName": "ISO 10642 8.8 zinc plated 8 TLP",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=57"
+  },
+  {
+    "groupId": 58,
+    "parentId": 52,
+    "parentLabel": "ISO 10642",
+    "parentTitle": "ISO 10642 -BB",
+    "groupName": "ISO 10642 8.8 ZN TX",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=58"
+  },
+  {
+    "groupId": 60,
+    "parentId": 52,
+    "parentLabel": "ISO 10642",
+    "parentTitle": "ISO 10642 -BB",
+    "groupName": "ISO 10642 A2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=60"
+  },
+  {
+    "groupId": 61,
+    "parentId": 52,
+    "parentLabel": "ISO 10642",
+    "parentTitle": "ISO 10642 -BB",
+    "groupName": "ISO 10642 A4",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=61"
+  },
+  {
+    "groupId": 856,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 4 type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=856"
+  },
+  {
+    "groupId": 857,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 4 ZN type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=857"
+  },
+  {
+    "groupId": 858,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 4 zinc plated 8 TLP type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=858"
+  },
+  {
+    "groupId": 860,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 4 HDG type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=860"
+  },
+  {
+    "groupId": 861,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 4 flZn/TL 480h type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=861"
+  },
+  {
+    "groupId": 862,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 4 type B - fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=862"
+  },
+  {
+    "groupId": 863,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 4 ZN type B - fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=863"
+  },
+  {
+    "groupId": 864,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 4 ZN type B - left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=864"
+  },
+  {
+    "groupId": 865,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 A2 type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=865"
+  },
+  {
+    "groupId": 866,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 A4 type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=866"
+  },
+  {
+    "groupId": 867,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 A2 type B - fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=867"
+  },
+  {
+    "groupId": 868,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 A4 type B - fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=868"
+  },
+  {
+    "groupId": 869,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 MS type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=869"
+  },
+  {
+    "groupId": 870,
+    "parentId": 855,
+    "parentLabel": "DIN 439",
+    "parentTitle": "DIN 439 -BB",
+    "groupName": "DIN 439 MS nickel plated type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=870"
+  },
+  {
+    "groupId": 891,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 1.7218",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=891"
+  },
+  {
+    "groupId": 892,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 6 AU",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=892"
+  },
+  {
+    "groupId": 893,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 6 AU fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=893"
+  },
+  {
+    "groupId": 894,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 6 AU left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=894"
+  },
+  {
+    "groupId": 895,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 6 AU left fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=895"
+  },
+  {
+    "groupId": 896,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 6 AU BSW",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=896"
+  },
+  {
+    "groupId": 897,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=897"
+  },
+  {
+    "groupId": 899,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=899"
+  },
+  {
+    "groupId": 902,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8 HDG",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=902"
+  },
+  {
+    "groupId": 903,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8 nickel plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=903"
+  },
+  {
+    "groupId": 905,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8 Черный fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=905"
+  },
+  {
+    "groupId": 906,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8 ZN fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=906"
+  },
+  {
+    "groupId": 907,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8 ZN left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=907"
+  },
+  {
+    "groupId": 909,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 10",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=909"
+  },
+  {
+    "groupId": 910,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 10 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=910"
+  },
+  {
+    "groupId": 913,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 10 fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=913"
+  },
+  {
+    "groupId": 914,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 10 ZN fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=914"
+  },
+  {
+    "groupId": 915,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 12",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=915"
+  },
+  {
+    "groupId": 916,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 5-2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=916"
+  },
+  {
+    "groupId": 917,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8 left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=917"
+  },
+  {
+    "groupId": 918,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A1/A2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=918"
+  },
+  {
+    "groupId": 919,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A2 (-70)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=919"
+  },
+  {
+    "groupId": 921,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A2 fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=921"
+  },
+  {
+    "groupId": 922,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A2 left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=922"
+  },
+  {
+    "groupId": 924,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A4 (-70)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=924"
+  },
+  {
+    "groupId": 926,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A4-80",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=926"
+  },
+  {
+    "groupId": 927,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 1.4571 (A 5)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=927"
+  },
+  {
+    "groupId": 928,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A4 left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=928"
+  },
+  {
+    "groupId": 930,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 MS",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=930"
+  },
+  {
+    "groupId": 931,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 MS nickel plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=931"
+  },
+  {
+    "groupId": 932,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 MS chrome plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=932"
+  },
+  {
+    "groupId": 933,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 MS",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=933"
+  },
+  {
+    "groupId": 935,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 CuNiSi",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=935"
+  },
+  {
+    "groupId": 936,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 AL",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=936"
+  },
+  {
+    "groupId": 937,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 Ti",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=937"
+  },
+  {
+    "groupId": 3191,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A2-70 lubricated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3191"
+  },
+  {
+    "groupId": 3192,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 A4-70 lubricated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3192"
+  },
+  {
+    "groupId": 3245,
+    "parentId": 885,
+    "parentLabel": "DIN 934",
+    "parentTitle": "DIN 934 -BB",
+    "groupName": "DIN 934 8 zinc plated 8 TLP + SL",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3245"
+  },
+  {
+    "groupId": 981,
+    "parentId": 980,
+    "parentLabel": "DIN 6923",
+    "parentTitle": "DIN 6923 -BB",
+    "groupName": "DIN 6923 8 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=981"
+  },
+  {
+    "groupId": 982,
+    "parentId": 980,
+    "parentLabel": "DIN 6923",
+    "parentTitle": "DIN 6923 -BB",
+    "groupName": "DIN 6923 A2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=982"
+  },
+  {
+    "groupId": 983,
+    "parentId": 980,
+    "parentLabel": "DIN 6923",
+    "parentTitle": "DIN 6923 -BB",
+    "groupName": "DIN 6923 A2 locking",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=983"
+  },
+  {
+    "groupId": 984,
+    "parentId": 980,
+    "parentLabel": "DIN 6923",
+    "parentTitle": "DIN 6923 -BB",
+    "groupName": "DIN 6923 A4",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=984"
+  },
+  {
+    "groupId": 985,
+    "parentId": 980,
+    "parentLabel": "DIN 6923",
+    "parentTitle": "DIN 6923 -BB",
+    "groupName": "DIN 6923 A4 locking",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=985"
+  },
+  {
+    "groupId": 986,
+    "parentId": 980,
+    "parentLabel": "DIN 6923",
+    "parentTitle": "DIN 6923 -BB",
+    "groupName": "DIN 6923 8 ZN locking",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=986"
+  },
+  {
+    "groupId": 988,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 5-2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=988"
+  },
+  {
+    "groupId": 989,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 5-2 AD W7",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=989"
+  },
+  {
+    "groupId": 990,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 5-2 ZN AD W7",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=990"
+  },
+  {
+    "groupId": 992,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 5-2 HDG AD W7",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=992"
+  },
+  {
+    "groupId": 993,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 C35 AD W7",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=993"
+  },
+  {
+    "groupId": 994,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 6 AU",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=994"
+  },
+  {
+    "groupId": 995,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 6 AU left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=995"
+  },
+  {
+    "groupId": 996,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 8",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=996"
+  },
+  {
+    "groupId": 998,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 8 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=998"
+  },
+  {
+    "groupId": 1000,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 8 HDG",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1000"
+  },
+  {
+    "groupId": 1001,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 8 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1001"
+  },
+  {
+    "groupId": 1002,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 8 nickel plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1002"
+  },
+  {
+    "groupId": 1003,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 8 ZN left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1003"
+  },
+  {
+    "groupId": 1004,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 10",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1004"
+  },
+  {
+    "groupId": 1005,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 10 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1005"
+  },
+  {
+    "groupId": 1008,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 10 HDG",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1008"
+  },
+  {
+    "groupId": 1009,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 10 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1009"
+  },
+  {
+    "groupId": 1010,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A1",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1010"
+  },
+  {
+    "groupId": 1011,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A2 (-70)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1011"
+  },
+  {
+    "groupId": 1012,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A4 (-70)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1012"
+  },
+  {
+    "groupId": 1013,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 1.4571 (A 5)",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1013"
+  },
+  {
+    "groupId": 1015,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A2 left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1015"
+  },
+  {
+    "groupId": 1016,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A4 left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1016"
+  },
+  {
+    "groupId": 1017,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 MS",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1017"
+  },
+  {
+    "groupId": 1018,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 MS nickel plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1018"
+  },
+  {
+    "groupId": 1019,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 MS chrome plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1019"
+  },
+  {
+    "groupId": 1020,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 CuNiSi",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1020"
+  },
+  {
+    "groupId": 1021,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 AL",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1021"
+  },
+  {
+    "groupId": 1022,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 Ti",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1022"
+  },
+  {
+    "groupId": 2619,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A4-70 AD W2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2619"
+  },
+  {
+    "groupId": 2620,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A2-70 AD W2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2620"
+  },
+  {
+    "groupId": 2829,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A4 Bumax88",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2829"
+  },
+  {
+    "groupId": 2830,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 1.7218 +QT",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2830"
+  },
+  {
+    "groupId": 2831,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 12",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2831"
+  },
+  {
+    "groupId": 2832,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 8 left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2832"
+  },
+  {
+    "groupId": 2833,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 1.7218 +QT ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2833"
+  },
+  {
+    "groupId": 2834,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A4 Bumax109",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2834"
+  },
+  {
+    "groupId": 2836,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A4-80",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2836"
+  },
+  {
+    "groupId": 3193,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A2-70 lubricated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3193"
+  },
+  {
+    "groupId": 3194,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 A4-70 lubricated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3194"
+  },
+  {
+    "groupId": 3246,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 8 zinc plated 8 TLP + SL",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3246"
+  },
+  {
+    "groupId": 3247,
+    "parentId": 987,
+    "parentLabel": "ISO 4032",
+    "parentTitle": "ISO 4032 -BB",
+    "groupName": "ISO 4032 10 flZnL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3247"
+  },
+  {
+    "groupId": 1030,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 5",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1030"
+  },
+  {
+    "groupId": 1031,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 5 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1031"
+  },
+  {
+    "groupId": 1032,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 A2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1032"
+  },
+  {
+    "groupId": 1033,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 A4",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1033"
+  },
+  {
+    "groupId": 1034,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 MS",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1034"
+  },
+  {
+    "groupId": 2837,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 4",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2837"
+  },
+  {
+    "groupId": 2839,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 4 flZn/TL 480h",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2839"
+  },
+  {
+    "groupId": 2840,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 4 zinc plated 8 TLP",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2840"
+  },
+  {
+    "groupId": 2841,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 4 HDG",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2841"
+  },
+  {
+    "groupId": 2842,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 4 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2842"
+  },
+  {
+    "groupId": 2843,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 MS nickel plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2843"
+  },
+  {
+    "groupId": 2844,
+    "parentId": 1029,
+    "parentLabel": "ISO 4035",
+    "parentTitle": "ISO 4035 -BB",
+    "groupName": "ISO 4035 4 ZN left",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2844"
+  },
+  {
+    "groupId": 1108,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 6/8 ZN Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1108"
+  },
+  {
+    "groupId": 1109,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 6/8 zinc plated 8 TLP Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1109"
+  },
+  {
+    "groupId": 1111,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 6/8 ZN Nylock fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1111"
+  },
+  {
+    "groupId": 1112,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 10 ZN Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1112"
+  },
+  {
+    "groupId": 1113,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 10 ZN Nylock fine",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1113"
+  },
+  {
+    "groupId": 1114,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 A2 Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1114"
+  },
+  {
+    "groupId": 1115,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 A4 Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1115"
+  },
+  {
+    "groupId": 1116,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 Nylock MS",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1116"
+  },
+  {
+    "groupId": 2866,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 8 flZn/TL 480h Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2866"
+  },
+  {
+    "groupId": 3195,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 Nylock A4-80",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3195"
+  },
+  {
+    "groupId": 3249,
+    "parentId": 1107,
+    "parentLabel": "DIN 985",
+    "parentTitle": "DIN 985 Nylock-BB",
+    "groupName": "DIN 985 8 zinc plated 8 TLP + SL Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3249"
+  },
+  {
+    "groupId": 1285,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1285"
+  },
+  {
+    "groupId": 1286,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV ZN type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1286"
+  },
+  {
+    "groupId": 1288,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV HDG type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1288"
+  },
+  {
+    "groupId": 1289,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV nickel plated type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1289"
+  },
+  {
+    "groupId": 1290,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV type B turned",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1290"
+  },
+  {
+    "groupId": 1291,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1291"
+  },
+  {
+    "groupId": 1292,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV ZN type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1292"
+  },
+  {
+    "groupId": 1294,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV black zinc plated type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1294"
+  },
+  {
+    "groupId": 1295,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 steel 140 HV HDG type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1295"
+  },
+  {
+    "groupId": 1296,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 A2 140HV type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1296"
+  },
+  {
+    "groupId": 1297,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 A2 140HV type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1297"
+  },
+  {
+    "groupId": 1298,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 A4 140HV type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1298"
+  },
+  {
+    "groupId": 1299,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 A4 140HV type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1299"
+  },
+  {
+    "groupId": 1300,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 1.4571 (A 5) type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1300"
+  },
+  {
+    "groupId": 1301,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 MS type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1301"
+  },
+  {
+    "groupId": 1302,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 MS nickel plated type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1302"
+  },
+  {
+    "groupId": 1303,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 MS chrome plated type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1303"
+  },
+  {
+    "groupId": 1304,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 MS type B turned",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1304"
+  },
+  {
+    "groupId": 1305,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 Cu type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1305"
+  },
+  {
+    "groupId": 1306,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 AL type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1306"
+  },
+  {
+    "groupId": 1307,
+    "parentId": 1284,
+    "parentLabel": "DIN 125",
+    "parentTitle": "DIN 125 -BB",
+    "groupName": "DIN 125 PA type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1307"
+  },
+  {
+    "groupId": 1356,
+    "parentId": 1355,
+    "parentLabel": "DIN 9021",
+    "parentTitle": "DIN 9021 -BB",
+    "groupName": "DIN 9021 steel 140/100 HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1356"
+  },
+  {
+    "groupId": 1357,
+    "parentId": 1355,
+    "parentLabel": "DIN 9021",
+    "parentTitle": "DIN 9021 -BB",
+    "groupName": "DIN 9021 steel 140/100 HV ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1357"
+  },
+  {
+    "groupId": 1359,
+    "parentId": 1355,
+    "parentLabel": "DIN 9021",
+    "parentTitle": "DIN 9021 -BB",
+    "groupName": "DIN 9021 steel 140/100 HV HDG",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1359"
+  },
+  {
+    "groupId": 1360,
+    "parentId": 1355,
+    "parentLabel": "DIN 9021",
+    "parentTitle": "DIN 9021 -BB",
+    "groupName": "DIN 9021 A2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1360"
+  },
+  {
+    "groupId": 1361,
+    "parentId": 1355,
+    "parentLabel": "DIN 9021",
+    "parentTitle": "DIN 9021 -BB",
+    "groupName": "DIN 9021 A4",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1361"
+  },
+  {
+    "groupId": 1362,
+    "parentId": 1355,
+    "parentLabel": "DIN 9021",
+    "parentTitle": "DIN 9021 -BB",
+    "groupName": "DIN 9021 MS",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1362"
+  },
+  {
+    "groupId": 1363,
+    "parentId": 1355,
+    "parentLabel": "DIN 9021",
+    "parentTitle": "DIN 9021 -BB",
+    "groupName": "DIN 9021 PA",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1363"
+  },
+  {
+    "groupId": 1368,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 300HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1368"
+  },
+  {
+    "groupId": 1369,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 300HV ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1369"
+  },
+  {
+    "groupId": 1371,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1371"
+  },
+  {
+    "groupId": 1372,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 200HV ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1372"
+  },
+  {
+    "groupId": 1373,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 200HV zinc plated 8 TLP",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1373"
+  },
+  {
+    "groupId": 1375,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 200HV HDG",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1375"
+  },
+  {
+    "groupId": 1376,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 A2 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1376"
+  },
+  {
+    "groupId": 1377,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 A4 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1377"
+  },
+  {
+    "groupId": 2909,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 300HV HDG",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2909"
+  },
+  {
+    "groupId": 2910,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 200HV nickel plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2910"
+  },
+  {
+    "groupId": 2911,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 A4 Bumax88 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2911"
+  },
+  {
+    "groupId": 2913,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 PA",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2913"
+  },
+  {
+    "groupId": 2914,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 MS nickel plated",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2914"
+  },
+  {
+    "groupId": 2915,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 A4 Bumax109 300HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2915"
+  },
+  {
+    "groupId": 2916,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 A5 (1.4571) 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2916"
+  },
+  {
+    "groupId": 2917,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 AL",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2917"
+  },
+  {
+    "groupId": 2918,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 Cu",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2918"
+  },
+  {
+    "groupId": 2919,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 MS",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2919"
+  },
+  {
+    "groupId": 3142,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 200HV nitro carburet",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3142"
+  },
+  {
+    "groupId": 3143,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 300HV ZN CE",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3143"
+  },
+  {
+    "groupId": 3201,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 200HV zp, nitro carburet",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3201"
+  },
+  {
+    "groupId": 3251,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 200HV zinc plated 8 TLP + S",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3251"
+  },
+  {
+    "groupId": 3252,
+    "parentId": 1367,
+    "parentLabel": "ISO 7089",
+    "parentTitle": "ISO 7089 -BB",
+    "groupName": "ISO 7089 300HV zinc plated 8 TLP + S",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3252"
+  },
+  {
+    "groupId": 1388,
+    "parentId": 1387,
+    "parentLabel": "ISO 7093",
+    "parentTitle": "ISO 7093 -BB",
+    "groupName": "ISO 7093 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1388"
+  },
+  {
+    "groupId": 1389,
+    "parentId": 1387,
+    "parentLabel": "ISO 7093",
+    "parentTitle": "ISO 7093 -BB",
+    "groupName": "ISO 7093 200HV ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1389"
+  },
+  {
+    "groupId": 1390,
+    "parentId": 1387,
+    "parentLabel": "ISO 7093",
+    "parentTitle": "ISO 7093 -BB",
+    "groupName": "ISO 7093 200HV HDG",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1390"
+  },
+  {
+    "groupId": 1391,
+    "parentId": 1387,
+    "parentLabel": "ISO 7093",
+    "parentTitle": "ISO 7093 -BB",
+    "groupName": "ISO 7093 A2 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1391"
+  },
+  {
+    "groupId": 1392,
+    "parentId": 1387,
+    "parentLabel": "ISO 7093",
+    "parentTitle": "ISO 7093 -BB",
+    "groupName": "ISO 7093 A4 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1392"
+  },
+  {
+    "groupId": 2924,
+    "parentId": 1387,
+    "parentLabel": "ISO 7093",
+    "parentTitle": "ISO 7093 -BB",
+    "groupName": "ISO 7093 A5 200HV",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2924"
+  },
+  {
+    "groupId": 3223,
+    "parentId": 1387,
+    "parentLabel": "ISO 7093",
+    "parentTitle": "ISO 7093 -BB",
+    "groupName": "ISO 7093 MS",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3223"
+  },
+  {
+    "groupId": 1430,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1430"
+  },
+  {
+    "groupId": 1431,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 ZN type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1431"
+  },
+  {
+    "groupId": 1432,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 zinc plated 8 TLP type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1432"
+  },
+  {
+    "groupId": 1434,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 HDG type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1434"
+  },
+  {
+    "groupId": 1435,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1435"
+  },
+  {
+    "groupId": 1436,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 ZN type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1436"
+  },
+  {
+    "groupId": 1437,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 zinc plated 8 TLP type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1437"
+  },
+  {
+    "groupId": 1439,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 HDG type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1439"
+  },
+  {
+    "groupId": 1440,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 1.4310 type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1440"
+  },
+  {
+    "groupId": 1441,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 A4 type A",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1441"
+  },
+  {
+    "groupId": 1442,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 1.4310 type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1442"
+  },
+  {
+    "groupId": 1443,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 A4 type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1443"
+  },
+  {
+    "groupId": 1444,
+    "parentId": 1429,
+    "parentLabel": "DIN 127",
+    "parentTitle": "DIN 127 -BB",
+    "groupName": "DIN 127 bronze type B",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=1444"
+  },
+  {
+    "groupId": 2650,
+    "parentId": 2649,
+    "parentLabel": "ISO 14583",
+    "parentTitle": "ISO 14583 -BB",
+    "groupName": "ISO 14583 A2 TX",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2650"
+  },
+  {
+    "groupId": 2651,
+    "parentId": 2649,
+    "parentLabel": "ISO 14583",
+    "parentTitle": "ISO 14583 -BB",
+    "groupName": "ISO 14583 4.8 ZN TX",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2651"
+  },
+  {
+    "groupId": 2658,
+    "parentId": 2657,
+    "parentLabel": "ISO 14579",
+    "parentTitle": "ISO 14579 TORX-BB",
+    "groupName": "ISO 14579 TORX 8.8 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2658"
+  },
+  {
+    "groupId": 2849,
+    "parentId": 2848,
+    "parentLabel": "EN 1661",
+    "parentTitle": "EN 1661 -BB",
+    "groupName": "EN 1661 A4",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2849"
+  },
+  {
+    "groupId": 2850,
+    "parentId": 2848,
+    "parentLabel": "EN 1661",
+    "parentTitle": "EN 1661 -BB",
+    "groupName": "EN 1661 8 ZN",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2850"
+  },
+  {
+    "groupId": 2851,
+    "parentId": 2848,
+    "parentLabel": "EN 1661",
+    "parentTitle": "EN 1661 -BB",
+    "groupName": "EN 1661 A2",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2851"
+  },
+  {
+    "groupId": 2897,
+    "parentId": 2895,
+    "parentLabel": "ISO 10511",
+    "parentTitle": "ISO 10511 Nylock-BB",
+    "groupName": "ISO 10511 4 ZN Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2897"
+  },
+  {
+    "groupId": 2898,
+    "parentId": 2895,
+    "parentLabel": "ISO 10511",
+    "parentTitle": "ISO 10511 Nylock-BB",
+    "groupName": "ISO 10511 4 zinc plated 8 TLP Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2898"
+  },
+  {
+    "groupId": 2899,
+    "parentId": 2895,
+    "parentLabel": "ISO 10511",
+    "parentTitle": "ISO 10511 Nylock-BB",
+    "groupName": "ISO 10511 5 ZN Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2899"
+  },
+  {
+    "groupId": 2900,
+    "parentId": 2895,
+    "parentLabel": "ISO 10511",
+    "parentTitle": "ISO 10511 Nylock-BB",
+    "groupName": "ISO 10511 A2 Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2900"
+  },
+  {
+    "groupId": 2901,
+    "parentId": 2895,
+    "parentLabel": "ISO 10511",
+    "parentTitle": "ISO 10511 Nylock-BB",
+    "groupName": "ISO 10511 A4 Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2901"
+  },
+  {
+    "groupId": 2902,
+    "parentId": 2895,
+    "parentLabel": "ISO 10511",
+    "parentTitle": "ISO 10511 Nylock-BB",
+    "groupName": "ISO 10511 MS Nylock",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=2902"
+  },
+  {
+    "groupId": 3166,
+    "parentId": 3165,
+    "parentLabel": "ISO 14581",
+    "parentTitle": "ISO 14581 -BB",
+    "groupName": "ISO 14581 A2 TX",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3166"
+  },
+  {
+    "groupId": 3167,
+    "parentId": 3165,
+    "parentLabel": "ISO 14581",
+    "parentTitle": "ISO 14581 -BB",
+    "groupName": "ISO 14581 8.8 ZN TX",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3167"
+  },
+  {
+    "groupId": 3168,
+    "parentId": 3165,
+    "parentLabel": "ISO 14581",
+    "parentTitle": "ISO 14581 -BB",
+    "groupName": "ISO 14581 4.8 ZN TX",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3168"
+  },
+  {
+    "groupId": 3169,
+    "parentId": 3165,
+    "parentLabel": "ISO 14581",
+    "parentTitle": "ISO 14581 -BB",
+    "groupName": "ISO 14581 A4 TX",
+    "url": "https://www.balticbolt.ee/Products/IndexByGroup?groupId=3169"
+  }
+]
